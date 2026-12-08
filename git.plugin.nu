@@ -432,12 +432,17 @@ def --wrapped gphu [...args: string] {
 }
 
 def --wrapped gphuo [...args: string] {
-  # Set origin as upstream
+  # Push the specified branch to origin and set it as upstream
   git push -u origin ...$args
 }
 
+def gphuoh [] {
+  # Push the currently checked out branch, and set it as upstream
+  git push -u origin HEAD
+}
+
 def gphuom [] {
-  # Set origin/main as upstream
+  # Push main and set origin/main as upstream
   git push -u origin main
 }
 

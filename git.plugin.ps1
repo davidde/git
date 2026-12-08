@@ -517,6 +517,14 @@ function gphuo {
   git push -u origin @args
 }
 
+function gphuoh {
+  # Transfer the currently checked out branch to the 'origin'
+  # remote repository, and set it to track its remote version.
+  # Usage: gphuoh
+
+  git push -u origin HEAD
+}
+
 function gphuom {
   # Transfer the 'main' branch to the 'origin' remote repository,
   # and set the local 'main' to track the remote 'main'.
