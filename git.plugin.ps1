@@ -444,6 +444,10 @@ function gm {
   git merge @args
 }
 
+function gma {
+  git merge --abort
+}
+
 function gmnff {
   git merge --no-ff @args
 }

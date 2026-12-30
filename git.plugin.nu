@@ -377,6 +377,10 @@ def --wrapped gm [...args: string] {
   git merge ...$args
 }
 
+def gma [] {
+  git merge --abort
+}
+
 def --wrapped gmnff [...args: string] {
   git merge --no-ff ...$args
 }
